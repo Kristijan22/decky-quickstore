@@ -1,0 +1,13 @@
+{
+  "name": "QuickStore",
+  "author": "Kristijan",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "store",
+      "library"
+    ],
+    "description": "Open the Steam store page from the game action row."
+  }
+}
