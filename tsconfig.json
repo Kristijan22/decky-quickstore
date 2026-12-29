@@ -4,17 +4,12 @@
     "module": "ESNext",
     "target": "ES2020",
     "jsx": "react-jsx",
-    "declaration": false,
     "moduleResolution": "node",
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "esModuleInterop": true,
     "noImplicitReturns": true,
-    "noImplicitThis": true,
-    "noImplicitAny": true,
-    "strict": true,
-    "allowSyntheticDefaultImports": true
+    "strict": true
   },
-  "include": ["src"],
-  "exclude": ["node_modules"]
+  "include": ["src"]
 }
